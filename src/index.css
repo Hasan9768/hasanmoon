@@ -1,0 +1,138 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==========================================
+   DARK THEME (default)
+   ========================================== */
+:root,
+[data-theme="dark"] {
+  --primary: #64ffda;
+  --primary-dark: #45e0be;
+  --primary-rgb: 100, 255, 218;
+  --bg-dark: #0a192f;
+  --bg-light: #112240;
+  --bg-lighter: #1a2d4a;
+  --text-primary: #ccd6f6;
+  --text-secondary: #8892b0;
+  --text-highlight: #e6f1ff;
+  --font-mono: 'Fira Code', 'Consolas', monospace;
+  --transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);
+  --shadow: rgba(2, 12, 27, 0.7);
+  --navbar-bg: rgba(10, 25, 47, 0.95);
+  --card-border: rgba(100, 255, 218, 0.08);
+  --card-border-hover: rgba(100, 255, 218, 0.25);
+  --badge-bg: rgba(100, 255, 218, 0.05);
+  --badge-border: rgba(100, 255, 218, 0.1);
+  --gradient-about: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg-light) 100%);
+  --section-line-bg: linear-gradient(to right, var(--bg-lighter), transparent);
+  --timeline-line-bg: linear-gradient(to bottom, var(--primary), rgba(100, 255, 218, 0.1));
+  --hero-grid-color: rgba(100, 255, 218, 0.03);
+  --scrollbar-track: #0a192f;
+  --selection-bg: rgba(100, 255, 218, 0.2);
+  --selection-color: #e6f1ff;
+}
+
+/* ==========================================
+   LIGHT THEME
+   ========================================== */
+[data-theme="light"] {
+  --primary: #0ea5e9;
+  --primary-dark: #0284c7;
+  --primary-rgb: 14, 165, 233;
+  --bg-dark: #f0f9ff;
+  --bg-light: #e0f2fe;
+  --bg-lighter: #ffffff;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --text-highlight: #0f172a;
+  --shadow: rgba(0, 0, 0, 0.1);
+  --navbar-bg: rgba(240, 249, 255, 0.95);
+  --card-border: rgba(14, 165, 233, 0.1);
+  --card-border-hover: rgba(14, 165, 233, 0.3);
+  --badge-bg: rgba(14, 165, 233, 0.06);
+  --badge-border: rgba(14, 165, 233, 0.15);
+  --gradient-about: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg-light) 100%);
+  --section-line-bg: linear-gradient(to right, rgba(14, 165, 233, 0.15), transparent);
+  --timeline-line-bg: linear-gradient(to bottom, var(--primary), rgba(14, 165, 233, 0.1));
+  --hero-grid-color: rgba(14, 165, 233, 0.04);
+  --scrollbar-track: #e2e8f0;
+  --selection-bg: rgba(14, 165, 233, 0.2);
+  --selection-color: #0f172a;
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--selection-color);
+}
+
+/* Theme transition on body */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Scrollbar */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary) var(--scrollbar-track);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+  transition: background 0.4s ease;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+  transition: background 0.4s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dark);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: none;
+  font-family: inherit;
+}
+
+input, textarea {
+  font-family: inherit;
+}
