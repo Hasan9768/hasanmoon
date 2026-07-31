@@ -33,7 +33,7 @@ const Hero = () => {
                 <span className="btn-icon">→</span>
               </button>
               <a 
-                href="/cv.html" 
+                href={`${import.meta.env.BASE_URL}cv.html`} 
                 className="btn btn-outline"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -47,7 +47,7 @@ const Hero = () => {
             <div className="hero-image-frame">
               <div className="hero-image-glow"></div>
               <img 
-                src="/hero-img.png" 
+                src={`${import.meta.env.BASE_URL}hero-img.png`} 
                 alt="Md. Hasan Moon" 
                 className="hero-image"
                 loading="eager"
